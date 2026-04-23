@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>javascript array sort</title>
+    </head>
+    <body>
+        <p>click the button to s the array in ascending and descending order</p>
+        <button onclick="function1()">ascending</button>
+        <button onclick="function2()">descending</button>
+        <p id="result"></p>
+        <script>
+            var num= [200,250,12,450,800]
+            document.getElementById("result").innerHTML=num
+                        function function1(){
+                num.sort(function(a,b) {
+                    return a-b
+                })
+                document.getElementById("result").innerHTML=num
+            }
+                        function function2(){
+                num.sort(function(a,b) {
+                    return b-a
+                })
+                document.getElementById("result").innerHTML=num
+            }
+        </script>
+    </body>
+</html>
